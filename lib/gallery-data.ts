@@ -283,11 +283,8 @@ export const GALLERY_CAMPAIGNS: Record<string, GalleryCampaignMeta> = {
 
 /**
  * Install clips on /gallery, rendered under the matching campaign.
- *
- * A third Cleveland clip (source file IMG_6644.mp4) drops in as one more
- * object — for example campaign "cleveland-oh", src
- * "/gallery/cleveland-wheat-pasting-install-3.mp4", plus its poster, title,
- * and caption. The grid maps this array and does not reserve an empty slot.
+ * Another clip is one more object here. The grid maps this array and does
+ * not reserve an empty slot.
  */
 export type GalleryVideo = {
   src: string;
@@ -312,6 +309,14 @@ export const GALLERY_VIDEOS: readonly GalleryVideo[] = [
     title: "Smoothing Odeon lineup posters during a Cleveland wheat paste install",
     caption:
       "The same Cleveland run for The Odeon. Paste, sheet, brush, then the yellow, pink, and orange lineup posters reading as one row.",
+    campaign: "cleveland-oh",
+  },
+  {
+    src: "/gallery/cleveland-wheat-pasting-install-3.mp4",
+    poster: "/gallery/cleveland-wheat-pasting-install-3-poster.webp",
+    title: "Brushing a yellow Odeon lineup poster in Cleveland",
+    caption:
+      "Cleveland install for The Odeon. A yellow 2027 lineup sheet goes on the wall, and the wash brush works the wheat paste flat.",
     campaign: "cleveland-oh",
   },
 ];

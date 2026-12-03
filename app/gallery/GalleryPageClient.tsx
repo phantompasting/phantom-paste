@@ -299,9 +299,8 @@ export default function GalleryPageClient() {
                     <h3 className="font-mono text-[9px] tracking-[0.3em] uppercase m-0 mb-3" style={{ color: "rgba(0,0,0,0.55)" }}>
                       Install clips
                     </h3>
-                    {/* 1 / 2 / 3 columns. Only real entries render, so two clips
-                        leave no empty third slot. Append one GALLERY_VIDEOS
-                        entry and the third cell appears. */}
+                    {/* 1 / 2 / 3 columns. Only GALLERY_VIDEOS entries render,
+                        so a short row never leaves an empty slot. */}
                     <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
                       {videos.map((video) => (
                         <figure key={video.src} className="m-0">

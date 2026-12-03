@@ -74,6 +74,10 @@ const IMAGE_META: Record<string, { title: string; caption: string }> = {
     title: "Odeon Lineup Posters in a Row — Cleveland",
     caption: "Yellow, pink, and orange Odeon concert lineup wheat paste posters side by side on a Cleveland wall — by Phantom Pasting",
   },
+  "cleveland-wheat-pasting-install-3-poster.webp": {
+    title: "Brushing a Yellow Odeon Lineup Poster — Cleveland",
+    caption: "Wash brush smoothing a yellow Odeon 2027 concert lineup wheat paste poster on a Cleveland wall — by Phantom Pasting",
+  },
   // ── Turtle Beach — Wynwood, Miami, FL ──
   "turtle-beach-wheat-paste-poster-wall-two-row-grid-nw-28th-st-wynwood-miami.webp": {
     title: "Turtle Beach Wheat Paste Poster Wall — Wynwood, Miami",
