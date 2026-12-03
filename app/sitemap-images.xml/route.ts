@@ -28,6 +28,52 @@ const BASE = "https://www.phantompasting.com";
 // title: short descriptive label (shown in Google Images search results)
 // caption: longer alt-style text for image context
 const IMAGE_META: Record<string, { title: string; caption: string }> = {
+  // ── Denver, CO — Denver Summit FC welcome for Sarah Gorden ──
+  "denver-sarah-gorden-wheat-pasting-1.webp": {
+    title: "Sarah Gorden Wheat Paste Wall — Denver",
+    caption: "Checkerboard wheat paste wall in Denver welcoming Sarah Gorden to Denver Summit FC, her portrait alternating with Welcome to Denver posters on brick — by Phantom Pasting",
+  },
+  "denver-sarah-gorden-wheat-pasting-2.webp": {
+    title: "Sarah Gorden Storefront Wheat Paste Grid — Denver",
+    caption: "Long wheat paste grid of Sarah Gorden and Welcome to Denver posters on a Denver storefront wall for Denver Summit FC — by Phantom Pasting",
+  },
+  "denver-sarah-gorden-wheat-pasting-3.webp": {
+    title: "Sarah Gorden Sidewalk Wheat Paste Grid — Denver",
+    caption: "Sarah Gorden Welcome to Denver wheat paste posters in a grid above a Denver sidewalk for Denver Summit FC — by Phantom Pasting",
+  },
+  "denver-sarah-gorden-wheat-pasting-4.webp": {
+    title: "Sarah Gorden Stucco Wheat Paste Grid — Denver",
+    caption: "Stepped wheat paste grid of Sarah Gorden and Welcome to Denver posters following a stucco wall in Denver — by Phantom Pasting",
+  },
+  "how-denver-welcomed-sarah-gorden-hero.webp": {
+    title: "How Denver Welcomed Sarah Gorden",
+    caption: "Wheat paste wall in Denver welcoming Sarah Gorden to Denver Summit FC, her portrait alternating with Welcome to Denver posters on brick — by Phantom Pasting",
+  },
+  // ── Cleveland, OH — The Odeon concert lineup ──
+  "cleveland-odeon-wheat-pasting-1.webp": {
+    title: "The Odeon Lineup Wheat Paste Posters — Cleveland",
+    caption: "The Odeon 2027 concert lineup wheat paste posters in a color grid on plywood hoarding in Cleveland — by Phantom Pasting",
+  },
+  "cleveland-odeon-wheat-pasting-2.webp": {
+    title: "The Odeon Lineup Poster Row — Cleveland",
+    caption: "The Odeon concert lineup wheat paste posters in a row of yellow, purple, orange, and pink sheets on a painted brick wall in Cleveland — by Phantom Pasting",
+  },
+  "cleveland-odeon-wheat-pasting-3.webp": {
+    title: "The Odeon Lineup Window Grid — Cleveland",
+    caption: "The Odeon 2027 lineup wheat paste posters in a color grid on a Cleveland storefront window — by Phantom Pasting",
+  },
+  "cleveland-odeon-wheat-pasting-4.webp": {
+    title: "The Odeon Lineup on Plywood — Cleveland",
+    caption: "The Odeon concert lineup wheat paste posters on plywood boards beside a Cleveland storefront — by Phantom Pasting",
+  },
+  "cleveland-wheat-pasting-install-1-poster.webp": {
+    title: "Brushing an Odeon Lineup Poster — Cleveland",
+    caption: "Wash brush smoothing an Odeon concert lineup wheat paste poster on a Cleveland wall — by Phantom Pasting",
+  },
+  "cleveland-wheat-pasting-install-2-poster.webp": {
+    title: "Odeon Lineup Posters in a Row — Cleveland",
+    caption: "Yellow, pink, and orange Odeon concert lineup wheat paste posters side by side on a Cleveland wall — by Phantom Pasting",
+  },
   // ── Turtle Beach — Wynwood, Miami, FL ──
   "turtle-beach-wheat-paste-poster-wall-two-row-grid-nw-28th-st-wynwood-miami.webp": {
     title: "Turtle Beach Wheat Paste Poster Wall — Wynwood, Miami",
@@ -587,6 +633,14 @@ const IMAGE_META: Record<string, { title: string; caption: string }> = {
 const PAGE_IMAGES: Record<string, string[]> = {
   // Gallery — all campaign photography
   "/gallery": Object.keys(IMAGE_META),
+
+  "/blog/how-denver-welcomed-sarah-gorden": [
+    "how-denver-welcomed-sarah-gorden-hero.webp",
+    "denver-sarah-gorden-wheat-pasting-1.webp",
+    "denver-sarah-gorden-wheat-pasting-2.webp",
+    "denver-sarah-gorden-wheat-pasting-3.webp",
+    "denver-sarah-gorden-wheat-pasting-4.webp",
+  ],
 
   "/blog/gta-iv-vice-city-marketing-wheat-paste": [
     "vice-city-streetwear-rideshare.webp",

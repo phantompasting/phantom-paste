@@ -183,6 +183,7 @@ export const ROUTES_META: RouteMeta[] = [
   { path: "/blog/wheat-pasting-for-musicians",            file: "content/blog/wheat-pasting-for-musicians.tsx",            priority: 0.8,  changeFreq: "monthly" },
   { path: "/blog/wheat-pasting-hollywood",                 file: "content/blog/wheat-pasting-hollywood.tsx",                priority: 0.8,  changeFreq: "monthly" },
   { path: "/blog/gta-iv-vice-city-marketing-wheat-paste",   file: "content/blog/gta-iv-vice-city-marketing-wheat-paste.tsx",  priority: 0.8,  changeFreq: "monthly" },
+  { path: "/blog/how-denver-welcomed-sarah-gorden",         file: "content/blog/how-denver-welcomed-sarah-gorden.tsx",        priority: 0.8,  changeFreq: "monthly" },
 ];
 
 // ── lastmod helper ────────────────────────────────────────────────────────────

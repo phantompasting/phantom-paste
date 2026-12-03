@@ -121,6 +121,49 @@ export interface BlogPostMeta {
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "how-denver-welcomed-sarah-gorden",
+    title: "How Denver Welcomed Sarah Gorden",
+    titleHighlight: "Sarah Gorden",
+    metaTitle: "How Denver Welcomed Sarah Gorden",
+    metaDescription:
+      "Denver Summit FC welcomed Sarah Gorden with wheat paste grids across the city. Why a physical wall cuts through the noise of a sports signing.",
+    excerpt:
+      "Denver Summit FC signed Sarah Gorden and the welcome went up on the walls. Wheat paste grids put the signing at eye level, where a feed post cannot stay.",
+    silo: "strategy-roi",
+    publishedAt: "2026-12-03",
+    updatedAt: "2026-12-03",
+    heroImage: "/blog/how-denver-welcomed-sarah-gorden-hero.webp",
+    heroAlt:
+      "Checkerboard wheat paste wall in Denver welcoming Sarah Gorden to Denver Summit FC, her portrait alternating with Welcome to Denver posters on brick",
+    authorSlug: MATEO_VARGAS.slug,
+    tags: ["denver", "sarah-gorden", "nwsl", "wheat-paste", "sports", "denver-summit-fc"],
+    wordCount: 1312,
+    faqs: [
+      {
+        q: "Who is Sarah Gorden?",
+        a: "Sarah Gorden is a veteran NWSL centerback and a Chicagoland native, the first DePaul athlete drafted to the league, in 2016. She played for the Chicago Stars / Red Stars through 2021, captained Angel City the last two seasons, and in 2026 was a Defender of the Year finalist, a Best XI Second Team pick, and a two-time Iron Woman who reached 150 NWSL appearances and helped anchor 10 shutouts.",
+      },
+      {
+        q: "What did Denver Summit FC announce about Sarah Gorden?",
+        a: "On Monday, November 30, 2026, Denver Summit FC signed her as a free agent on a three-year deal through the 2029 NWSL season. She will wear No. 23 and report in January. She joins a backline with reigning NWSL Defender of the Year Janine Sonis and five-time Iron Woman Kaleigh Kurtz. Curt Johnson is the general manager and Nick Cushing is the head coach.",
+      },
+      {
+        q: "Why wheat paste a player signing instead of only posting it online?",
+        a: "A feed post is gone by the next scroll. A wheat paste grid stays on the walk, at eye level, for as long as the paste holds. People pass it more than once, on foot, which is the frequency a sports launch needs after the announcement day is over.",
+      },
+      {
+        q: "How does a multi-poster wheat paste grid work?",
+        a: "Two or more designs repeat across a wall so the block reads as one piece from the corner and as a face and a line up close. The paste goes on the wall, the sheet goes on the paste, and the brush works from the center out. High-foot-traffic corridors are where that repetition gets read.",
+      },
+      {
+        q: "Is wild posting different from wheat pasting?",
+        a: "On the wall, no. Wild posting is the media-buying name for the same paste-and-paper format. Wheat pasting is the technique: flour-and-water paste, paper, and a brush. Phantom Pasting names the service wheat pasting.",
+      },
+    ],
+    relatedSlugs: ["wheat-pasting-campaign", "what-is-wheat-pasting", "wheat-pasting-seattle"],
+    status: "published",
+  },
+  {
     slug: "gta-iv-vice-city-marketing-wheat-paste",
     title: "GTA IV (Vice City) Marketing: Why Companies Piggyback on a Video Game and the Hype Behind It",
     titleHighlight: "GTA IV (Vice City)",

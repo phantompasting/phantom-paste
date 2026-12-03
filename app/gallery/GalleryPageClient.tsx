@@ -4,7 +4,7 @@ import { useState, useCallback, useRef } from "react";
 import Image from "next/image";
 import dynamic from "next/dynamic";
 import Link from "next/link";
-import { GALLERY_IMGS, GALLERY_CAMPAIGNS } from "@/lib/gallery-data";
+import { GALLERY_IMGS, GALLERY_CAMPAIGNS, GALLERY_VIDEOS, type GalleryCampaignMeta } from "@/lib/gallery-data";
 import { galleryLoader } from "@/lib/galleryLoader";
 
 // Lightbox is the only surface that needs framer-motion. Loading it on demand
@@ -27,7 +27,7 @@ const CAMPAIGN_ORDER = Array.from(new Set(GALLERY_IMGS.map((img) => img.campaign
 
 function groupByCampaign(entries: Entry[]) {
   return CAMPAIGN_ORDER
-    .map((id) => ({ id, meta: GALLERY_CAMPAIGNS[id] ?? { name: id, place: "" } as { name: string; place: string; when?: string; href?: string }, entries: entries.filter((e) => e.img.campaign === id) }))
+    .map((id) => ({ id, meta: (GALLERY_CAMPAIGNS[id] ?? { name: id, place: "" }) as GalleryCampaignMeta, entries: entries.filter((e) => e.img.campaign === id) }))
     .filter((g) => g.entries.length > 0);
 }
 
@@ -196,6 +196,7 @@ export default function GalleryPageClient() {
             const isOpen = expanded[group.id] || group.entries.length <= PREVIEW_COUNT;
             const shown = isOpen ? group.entries : group.entries.slice(0, PREVIEW_COUNT);
             const formats = Array.from(new Set(group.entries.map((e) => e.img.tag)));
+            const videos = GALLERY_VIDEOS.filter((video) => video.campaign === group.id);
             return (
               <article key={group.id} aria-labelledby={`campaign-${group.id}`}>
                 {/* Campaign header */}
@@ -209,6 +210,12 @@ export default function GalleryPageClient() {
                       style={{ fontSize: "clamp(22px, 2.6vw, 34px)", letterSpacing: "-0.03em", color: "#1A1A1A" }}>
                       {group.meta.name}<span style={{ color: ACCENT }}>.</span>
                     </h2>
+                    {group.meta.summary && (
+                      <p className="font-light leading-relaxed m-0 mt-3 max-w-[62ch]"
+                        style={{ fontSize: "15px", color: "rgba(0,0,0,0.72)" }}>
+                        {group.meta.summary}
+                      </p>
+                    )}
                     <div className="flex flex-wrap gap-1.5 mt-3">
                       {formats.map((f) => (
                         <span key={f} className="font-mono text-[9px] tracking-[0.18em] uppercase px-2.5 py-1 rounded-full"
@@ -218,6 +225,7 @@ export default function GalleryPageClient() {
                       ))}
                       <span className="font-mono text-[9px] tracking-[0.18em] uppercase px-2.5 py-1" style={{ color: "rgba(0,0,0,0.45)" }}>
                         {group.entries.length} {group.entries.length === 1 ? "Photo" : "Photos"}
+                        {videos.length > 0 ? ` · ${videos.length} ${videos.length === 1 ? "Clip" : "Clips"}` : ""}
                       </span>
                     </div>
                   </div>
@@ -285,6 +293,38 @@ export default function GalleryPageClient() {
                     );
                   })}
                 </div>
+
+                {videos.length > 0 && (
+                  <div className="mt-6">
+                    <h3 className="font-mono text-[9px] tracking-[0.3em] uppercase m-0 mb-3" style={{ color: "rgba(0,0,0,0.55)" }}>
+                      Install clips
+                    </h3>
+                    {/* 1 / 2 / 3 columns. Only real entries render, so two clips
+                        leave no empty third slot. Append one GALLERY_VIDEOS
+                        entry and the third cell appears. */}
+                    <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
+                      {videos.map((video) => (
+                        <figure key={video.src} className="m-0">
+                          <video
+                            className="w-full rounded-2xl block"
+                            style={{ aspectRatio: "16 / 9", background: "#1A1A1A", objectFit: "contain" }}
+                            src={video.src}
+                            poster={video.poster}
+                            controls
+                            playsInline
+                            preload="metadata"
+                            aria-label={video.title}
+                            title={video.title}
+                          />
+                          <figcaption className="font-light leading-relaxed mt-2" style={{ fontSize: "13px", color: "rgba(0,0,0,0.62)" }}>
+                            <span className="font-bold block" style={{ color: "#1A1A1A" }}>{video.title}</span>
+                            {video.caption}
+                          </figcaption>
+                        </figure>
+                      ))}
+                    </div>
+                  </div>
+                )}
 
                 {!isOpen && (
                   <div className="flex justify-center mt-2">

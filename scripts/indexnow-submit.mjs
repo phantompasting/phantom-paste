@@ -112,6 +112,7 @@ const URL_LIST = [
   `https://${HOST}/blog/wheat-pasting-los-angeles`,
   `https://${HOST}/blog/wheat-pasting-new-york`,
   `https://${HOST}/blog/wheat-pasting-phoenix`,
+  `https://${HOST}/blog/how-denver-welcomed-sarah-gorden`,
 ];
 
 async function submitToOne(endpoint, payload) {

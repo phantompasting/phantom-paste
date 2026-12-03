@@ -9,6 +9,22 @@
  * /locations/los-angeles on the "wheat pasting los angeles" service query.
  */
 export const GALLERY_IMGS = [
+  // ── Denver, CO — Denver Summit FC welcome for Sarah Gorden ──
+  // "Welcome to Denver" wheat paste grids: her portrait alternating with
+  // the welcome line. Logo watermark on all four. No street names.
+  { src: "/gallery/denver-sarah-gorden-wheat-pasting-1.webp", label: "Denver — Brick Wall", alt: "Checkerboard wheat paste wall in Denver welcoming Sarah Gorden to Denver Summit FC, her portrait alternating with Welcome to Denver posters on brick", tag: "Wheat Paste", campaign: "denver-co" },
+  { src: "/gallery/denver-sarah-gorden-wheat-pasting-2.webp", label: "Denver — Storefront Wall", alt: "Long wheat paste grid of Sarah Gorden and Welcome to Denver posters on a Denver storefront wall for Denver Summit FC", tag: "Wheat Paste", campaign: "denver-co" },
+  { src: "/gallery/denver-sarah-gorden-wheat-pasting-3.webp", label: "Denver — Sidewalk", alt: "Sarah Gorden Welcome to Denver wheat paste posters in a grid above a Denver sidewalk for Denver Summit FC", tag: "Wheat Paste", campaign: "denver-co" },
+  { src: "/gallery/denver-sarah-gorden-wheat-pasting-4.webp", label: "Denver — Stucco Wall", alt: "Stepped wheat paste grid of Sarah Gorden and Welcome to Denver posters following a stucco wall in Denver", tag: "Wheat Paste", campaign: "denver-co" },
+
+  // ── Cleveland, OH — The Odeon concert lineup ──
+  // 2027 lineup wheat paste for The Odeon, a live music venue in Cleveland.
+  // Logo watermark on all four. Install clips live in GALLERY_VIDEOS.
+  { src: "/gallery/cleveland-odeon-wheat-pasting-1.webp", label: "Cleveland — Plywood Hoarding", alt: "The Odeon 2027 concert lineup wheat paste posters in a color grid on plywood hoarding in Cleveland", tag: "Wheat Paste", campaign: "cleveland-oh" },
+  { src: "/gallery/cleveland-odeon-wheat-pasting-2.webp", label: "Cleveland — Brick Row", alt: "The Odeon concert lineup wheat paste posters in a row of yellow, purple, orange, and pink sheets on a painted brick wall in Cleveland", tag: "Wheat Paste", campaign: "cleveland-oh" },
+  { src: "/gallery/cleveland-odeon-wheat-pasting-3.webp", label: "Cleveland — Window Grid", alt: "The Odeon 2027 lineup wheat paste posters in a color grid on a Cleveland storefront window", tag: "Wheat Paste", campaign: "cleveland-oh" },
+  { src: "/gallery/cleveland-odeon-wheat-pasting-4.webp", label: "Cleveland — Plywood Boards", alt: "The Odeon concert lineup wheat paste posters on plywood boards beside a Cleveland storefront", tag: "Wheat Paste", campaign: "cleveland-oh" },
+
   // ── Turtle Beach — Wynwood, Miami, FL (latest job) ──
   // Three-design 24"x36" teaser series ("Look familiar?" / "12 1 26") in
   // two-row grids along NW 28th St and N Miami Ave in Wynwood. Wave 1
@@ -216,7 +232,28 @@ export type GalleryImg = typeof GALLERY_IMGS[number];
  * each campaign's first appearance in GALLERY_IMGS (newest first), so a new
  * job only needs its photos at the top of the list plus one entry below.
  */
-export const GALLERY_CAMPAIGNS: Record<string, { name: string; place: string; when?: string; href?: string }> = {
+export type GalleryCampaignMeta = {
+  name: string;
+  place: string;
+  when?: string;
+  href?: string;
+  /** One sentence on what the run was for. City and purpose only. */
+  summary?: string;
+};
+
+export const GALLERY_CAMPAIGNS: Record<string, GalleryCampaignMeta> = {
+  "denver-co": {
+    name: "Denver, CO",
+    place: "Denver Summit FC",
+    summary:
+      "Denver Summit FC’s “Welcome to Denver” wheat pasting campaign for NWSL defender Sarah Gorden.",
+  },
+  "cleveland-oh": {
+    name: "Cleveland, OH",
+    place: "The Odeon",
+    summary:
+      "The Odeon live music venue concert lineup wheat pasting campaign in Cleveland.",
+  },
   "turtle-beach-miami":  { name: "Turtle Beach",                       place: "Wynwood, Miami, FL",         when: "Nov 2026" },
   "flatirons-college":   { name: "Flatirons College",                  place: "Lafayette, CO",              when: "Nov 2026" },
   "banksy-bay-area":     { name: "The Banksy Art Exhibit",             place: "Oakland + Emeryville, CA",   when: "Oct 2026" },
@@ -243,3 +280,38 @@ export const GALLERY_CAMPAIGNS: Record<string, { name: string; place: string; wh
   "vaura-pilates":       { name: "Vaura Pilates",                      place: "Austin, TX" },
   "street-flyering":     { name: "Street Flyering",                    place: "Los Angeles" },
 };
+
+/**
+ * Install clips on /gallery, rendered under the matching campaign.
+ *
+ * A third Cleveland clip (source file IMG_6644.mp4) drops in as one more
+ * object — for example campaign "cleveland-oh", src
+ * "/gallery/cleveland-wheat-pasting-install-3.mp4", plus its poster, title,
+ * and caption. The grid maps this array and does not reserve an empty slot.
+ */
+export type GalleryVideo = {
+  src: string;
+  poster: string;
+  title: string;
+  caption: string;
+  campaign: string;
+};
+
+export const GALLERY_VIDEOS: readonly GalleryVideo[] = [
+  {
+    src: "/gallery/cleveland-wheat-pasting-install-1.mp4",
+    poster: "/gallery/cleveland-wheat-pasting-install-1-poster.webp",
+    title: "Brushing an Odeon lineup poster onto a Cleveland wall",
+    caption:
+      "Cleveland install for The Odeon. A lineup sheet goes on the wall, then the wash brush works the wheat paste smooth from the center out.",
+    campaign: "cleveland-oh",
+  },
+  {
+    src: "/gallery/cleveland-wheat-pasting-install-2.mp4",
+    poster: "/gallery/cleveland-wheat-pasting-install-2-poster.webp",
+    title: "Smoothing Odeon lineup posters during a Cleveland wheat paste install",
+    caption:
+      "The same Cleveland run for The Odeon. Paste, sheet, brush, then the yellow, pink, and orange lineup posters reading as one row.",
+    campaign: "cleveland-oh",
+  },
+];
