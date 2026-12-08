@@ -95,6 +95,16 @@ const IMAGE_META: Record<string, { title: string; caption: string }> = {
     title: "Turtle Beach Wheat Paste Posters on a Storefront — Wynwood, Miami",
     caption: "Six Turtle Beach wheat paste posters in a two-row block on a graffiti-covered storefront wall on North Miami Avenue in Wynwood, Miami — by Phantom Pasting",
   },
+  // Blog-only. Instagram's own Miami posters are not a Phantom Pasting
+  // install. The Turtle Beach sheets on the same wall are.
+  "instagram-panel-beside-turtle-beach-miami.webp": {
+    title: "Instagram Panel Beside Turtle Beach Posters — Miami",
+    caption: "Instagram's black panel beside four Turtle Beach wheat paste posters in Miami. Phantom Pasting installed the Turtle Beach posters and did not run the Instagram campaign.",
+  },
+  "instagram-ooh-miami-construction-fence.webp": {
+    title: "Instagram and Turtle Beach Posters on a Miami Fence",
+    caption: "Miami construction fence with Instagram posters and Turtle Beach wheat paste posters at the right end. Phantom Pasting installed the Turtle Beach posters and did not run the Instagram campaign.",
+  },
   // Blog-only. No street address and no install date in the filename.
   // These live in /public/blog, not the gallery.
   "gta-vice-city-wheat-paste-posters-ripped.webp": {
@@ -637,6 +647,11 @@ const IMAGE_META: Record<string, { title: string; caption: string }> = {
 const PAGE_IMAGES: Record<string, string[]> = {
   // Gallery — all campaign photography
   "/gallery": Object.keys(IMAGE_META),
+
+  "/blog/instagram-ooh-advertising": [
+    "instagram-panel-beside-turtle-beach-miami.webp",
+    "instagram-ooh-miami-construction-fence.webp",
+  ],
 
   "/blog/how-denver-welcomed-sarah-gorden": [
     "how-denver-welcomed-sarah-gorden-hero.webp",
