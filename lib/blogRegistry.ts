@@ -121,6 +121,46 @@ export interface BlogPostMeta {
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "instagram-ooh-advertising",
+    title:
+      'Even the Biggest Advertisers\' Tool, "Instagram," Is Doing OOH Advertising and Wheat Paste',
+    titleHighlight: "Instagram",
+    metaTitle: "Even Instagram Is Doing OOH Advertising and Wheat Paste",
+    metaDescription:
+      "Instagram is doing OOH advertising and wheat paste in Miami. Phantom Pasting did not run that campaign. Our Turtle Beach posters sit beside Instagram's.",
+    excerpt:
+      "Instagram is doing out-of-home advertising and wheat paste in Miami, and Phantom Pasting did not run that campaign. During our Turtle Beach campaign, we put some of our posters on the same wall, next to Instagram's.",
+    silo: "strategy-roi",
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    heroImage: "/blog/instagram-ooh-miami-construction-fence.webp",
+    heroAlt:
+      "Miami construction fence with Instagram posters and Turtle Beach posters at the right end",
+    authorSlug: MATEO_VARGAS.slug,
+    tags: ["instagram", "ooh", "wheat-paste", "miami", "turtle-beach", "out-of-home"],
+    wordCount: 544,
+    faqs: [
+      {
+        q: "Did Phantom Pasting run the Instagram campaign?",
+        a: "No. Phantom Pasting did not run the Instagram campaign. During our Turtle Beach campaign, we put some of our posters on the same wall, next to Instagram's.",
+      },
+      {
+        q: "Is Instagram doing out-of-home advertising?",
+        a: "Yes. Instagram's own posters are up on walls in Miami, which is out-of-home advertising and the same street format used for wheat paste.",
+      },
+      {
+        q: "Why would the biggest advertisers' tool use the street?",
+        a: "Because a wall reaches people who are walking through a neighborhood, not scrolling a feed. Physical posters stay up, get seen in person, and often get photographed.",
+      },
+    ],
+    relatedSlugs: [
+      "online-ads-vs-street-ads",
+      "guerrilla-marketing-for-business",
+      "wheat-pasting-vs-billboards",
+    ],
+    status: "published",
+  },
+  {
     slug: "how-denver-welcomed-sarah-gorden",
     title: "How Denver Welcomed Sarah Gorden",
     titleHighlight: "Sarah Gorden",
