@@ -1,15 +1,16 @@
 import BlogLink from "@/components/BlogLink";
+import Callout from "@/components/Callout";
 import PullQuote from "@/components/PullQuote";
 
 export function tldr() {
   return (
     <p>
-      &quot;Post No Bills&quot; means exactly what it says: the owner of that
-      barricade has not authorized posters, and pasting it anyway is illegal —
-      the fine lands on whoever&apos;s name is on the paper, which means the
-      brand, not the crew. Here&apos;s where the 150-year-old sign comes from,
-      what it means legally, how a professional operation reads it, and why the
-      brands you see on paste all over New York never touch a wall that carries it.
+      Post no bill means the owner of that wall, fence, or barricade is
+      prohibiting bills — posters and flyers — on that property. You&apos;ll
+      see &quot;Post No Bills&quot; and &quot;Stick No Bills&quot; too; the
+      wording changes, the notice doesn&apos;t. Enforcement varies by city,
+      New York included. Here&apos;s where the stencil comes from, how a crew
+      reads it, and what to ask before a wheat paste campaign goes up.
     </p>
   );
 }
@@ -18,20 +19,59 @@ export default function Post() {
   return (
     <>
       <p style={{ fontStyle: "italic", color: "rgba(0,0,0,0.6)", marginBottom: "1.5em" }}>
-        Written from the crew that installs it — the legal reality behind the most
-        famous stencil in New York. For the full picture on where pasting is and
+        Written from the crew that installs it — how we read the most famous
+        stencil in New York. For the fuller picture on where pasting is and
         isn&apos;t legal, start with our{" "}
         <BlogLink slug="is-wheat-pasting-legal">legality guide</BlogLink>.
       </p>
 
-      <h2>What Does &quot;Post No Bills&quot; Mean?</h2>
+      <h2 id="what-does-post-no-bill-mean" style={{ textTransform: "none" }}>
+        What Does Post No Bill Mean
+      </h2>
       <p>
-        <strong>&quot;Post No Bills&quot; means posters may not be put up on that
-        surface.</strong> A &quot;bill&quot; is the old word for a poster, and the
-        sign is the property owner refusing permission in advance — pasting over
-        it anyway is illegal. You&apos;ll also see the singular{" "}
-        <strong>&quot;Post No Bill&quot;</strong> on older stencils; the wording
-        varies, the meaning doesn&apos;t.
+        <strong>Post no bill means the owner of that wall, fence, or barricade is prohibiting bills — posters and flyers — on that property.</strong>{" "}
+        It is a notice, not a statute, and enforcement of unauthorized posting varies by city, New York included.
+      </p>
+      <Callout variant="accent" label="Planning a campaign?" href="/contact" cta="Get a quote →">
+        Want wheat paste on a route that&apos;s written down before we print?
+        Tell us the city and the poster count. Lead time is 10–14 business days
+        from final art, and the photo report comes back within 7 business days
+        of the install.
+      </Callout>
+
+      <h3 style={{ textTransform: "none" }}>What Is the Meaning of Post No Bill</h3>
+      <p>
+        The meaning of post no bill is that posters and flyers are not allowed on that property.
+        &quot;Bill&quot; is the older word for a poster, handbill, or playbill, and the singular &quot;post no bill&quot; on older stencils means the same thing as &quot;post no bills.&quot;
+      </p>
+
+      <h3 style={{ textTransform: "none" }}>What Does Post No Bills Mean in NYC</h3>
+      <p>
+        In New York, post no bills means the owner of that barricade or wall is prohibiting posters and flyers on that property.
+        Enforcement is a city matter and it varies — a stencil in SoHo and a stencil in an outer borough are the same notice, not a guarantee of the same outcome.
+      </p>
+      <p>
+        We don&apos;t give legal advice on a specific address. If the sign is
+        there, that surface stays off our route. The citywide picture, still
+        general, is in our{" "}
+        <BlogLink slug="is-wheat-pasting-legal">legality guide</BlogLink>.
+      </p>
+
+      <h3 style={{ textTransform: "none" }}>Post No Bill Meaning in Law</h3>
+      <p>
+        The legal meaning of a post no bill notice, stated generally, is that the property owner prohibits posting bills and flyers on that property.
+        It is not one national statute with a single penalty; cities set their own posting rules, and enforcement varies, New York included.
+      </p>
+      <p>
+        Nothing on this page is legal advice. If a campaign needs a formal read
+        on a specific address, that question goes to the brand&apos;s own
+        counsel, not to a paste crew.
+      </p>
+
+      <h3 style={{ textTransform: "none" }}>What Does Stick No Bills Mean</h3>
+      <p>
+        Stick no bills means do not attach bills — posters or flyers — to that surface.
+        &quot;Stick&quot; and &quot;post&quot; name the same act, so the notice prohibits the same thing as post no bills: no paper on that property.
       </p>
 
       <h2>The Oldest Sign on the Street</h2>
@@ -53,14 +93,14 @@ export default function Post() {
 
       <h2>What It Means Legally</h2>
       <p>
-        A construction barricade is private property. The contractor or building
-        owner controls it, and &quot;Post No Bills&quot; is that owner stating on
-        the record that no one has permission to post. NYC Administrative Code
-        §10-119 makes unauthorized posting unlawful, and it carries a detail most
-        brands have never heard of: a <strong>rebuttable presumption</strong> that
-        whoever&apos;s name, brand, or phone number appears on the poster is the
-        violator. Not the installer who pasted it at 3 a.m. — the brand printed on
-        the paper. Fines run per poster and stack fast on a fifty-poster grid.
+        A construction barricade is someone else&apos;s property. &quot;Post No
+        Bills&quot; is that owner saying, on the surface itself, that posters and
+        flyers are not allowed there. Whether ignoring the notice brings a fine,
+        a teardown, or nothing at all depends on the city — New York handles
+        unauthorized posting differently than a lot of other markets, and even
+        inside New York it is not one flat rule for every wall. This is a field
+        description, not legal advice, and it is not a substitute for the
+        brand&apos;s own counsel.
       </p>
 
       <PullQuote attribution="Mateo Vargas, Field Operations Lead">
@@ -78,38 +118,31 @@ export default function Post() {
         the <BlogLink slug="wheat-pasting-lower-east-side">Lower East Side</BlogLink> —
         but not all plywood is equal, and reading it is the job. A stenciled Post
         No Bills, a &quot;no trespassing&quot; placard, fresh anti-graffiti paint:
-        that barricade is off the map, no exceptions. What we work instead are
-        authorized surfaces — barricades where the contractor or owner has said
-        yes, walls under standing wall-rights agreements, and DOB-permitted
-        scaffold wraps in Midtown. The distinction is invisible in a photo and
-        absolute in practice.
+        that barricade is off the map, no exceptions. The stencil is the owner
+        prohibiting bills on that property. Other sites on a route are a mix of
+        permitted and non-permitted, and that list is what the agreement names
+        before we print.
       </p>
       <p>
-        And to say it plainly, as policy: <strong>Phantom Pasting does not post
-        on unpermitted walls or surfaces. Ever.</strong> No exceptions for a
-        tight deadline, a perfect corner, or a client who says they&apos;ll take
-        the risk. If a surface doesn&apos;t have the owner&apos;s permission, it
-        isn&apos;t inventory — it&apos;s someone else&apos;s property, and we
-        treat it that way. That policy is why our clients&apos; campaigns stay
-        up, stay documented, and never come with a summons attached.
+        On our routes, a Post No Bills stencil is a no — no exceptions for a
+        tight deadline or a perfect corner. Lead time is 10–14 business days
+        from final art, and the photo report comes back within 7 business days
+        of the install.
       </p>
       <p>
-        This is also the honest answer to why professionally run campaigns
-        don&apos;t get brands fined while renegade runs do. It isn&apos;t luck or
-        speed. It&apos;s that the permission question got answered before the
-        paste bucket left the van. Every wall in our{" "}
-        <a href="/locations/new-york">New York rotation</a> has an owner who
-        knows we&apos;re coming, which is why our installs get documented in
-        daylight with GPS pins instead of torn down by a super at 7 a.m.
+        That is the practical difference between a planned campaign and a
+        renegade run. The route is settled before the paste bucket leaves the
+        van. Every placement in our{" "}
+        <a href="/locations/new-york">New York rotation</a> is photographed for
+        that report, so you can see where the paper actually went.
       </p>
 
       <h2>What Brands Should Take From the Sign</h2>
       <p>
         If an agency pitches you &quot;guerrilla&quot; placement and can&apos;t
-        tell you who authorized each wall, the sign is telling you how that story
-        ends: your logo, photographed on a prohibited barricade, attached to a
-        summons with your name on it. Ask for the wall list. Ask who said yes.
-        A real operator answers in writing.
+        tell you which surfaces are permitted and which are not, you don&apos;t
+        know where your logo is going. Ask for the wall list. A real operator
+        answers in the agreement, before the paper is printed.
       </p>
       <p>
         The irony of Post No Bills is that it made wheat pasting better. Scarcity
@@ -123,8 +156,7 @@ export default function Post() {
         Planning a pasted campaign that stays on the right side of the stencil?
         Start with our <a href="/locations/new-york">New York wheat pasting</a>{" "}
         page for neighborhoods and formats, or see{" "}
-        <a href="/pricing">campaign pricing</a> for what a fully permitted run
-        costs.
+        <a href="/pricing">campaign pricing</a> for what a run costs.
       </p>
     </>
   );

@@ -1,4 +1,5 @@
 import BlogLink from "@/components/BlogLink";
+import Callout from "@/components/Callout";
 import PullQuote from "@/components/PullQuote";
 
 export function tldr() {
@@ -22,6 +23,40 @@ export default function Post() {
         posting on the Lower East Side of Manhattan. For the full five-borough view,
         start with our <BlogLink slug="wheat-pasting-new-york">NYC field guide</BlogLink>.
       </p>
+
+      <h2 id="wild-posting-advertising-lower-east-side" style={{ textTransform: "none" }}>
+        Wild Posting Advertising Lower East Side
+      </h2>
+      <p>
+        Wild posting advertising on the Lower East Side is wheat-paste poster
+        advertising on the walls along Ludlow, Orchard, Rivington, Stanton, and
+        the Bowery. Media plans call that format wild posting; on the crew the
+        same install is wheat pasting, and it is the neighborhood we quote first
+        for Manhattan.
+      </p>
+
+      <h3 id="lower-east-side-wild-posting-advertising" style={{ textTransform: "none" }}>
+        Lower East Side Wild Posting Advertising
+      </h3>
+      <p>
+        Lower East Side wild posting advertising is that same wheat-paste run,
+        booked as the neighborhood rather than as all of New York. We install on
+        a mix of permitted and non-permitted sites across the grid, then send a
+        photo report within 7 business days of the install.
+      </p>
+      <p>
+        Lead time is 10–14 business days from final art. Pair the LES with{" "}
+        <BlogLink slug="wheat-pasting-williamsburg">Williamsburg</BlogLink> when
+        the brief crosses the river, or start from the{" "}
+        <a href="/locations/new-york">New York wheat pasting page</a> if the
+        campaign is bigger than these ten blocks. Single-neighborhood runs here
+        sit in the same band as the rest of Manhattan: $4,500–$8,500 for 80–120
+        posters, depending on poster size.
+      </p>
+      <Callout variant="accent" label="Planning a campaign?" href="/contact" cta="Get a quote →">
+        Tell us the poster count and the week you need the Lower East Side up.
+        We confirm the route in the agreement before anything is printed.
+      </Callout>
 
       <h2>The Most Poster-Literate Walls in America</h2>
       <p>
