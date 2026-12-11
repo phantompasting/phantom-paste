@@ -639,7 +639,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: "How much does a Lower East Side poster campaign cost?",
-        a: "LES campaigns fall under our single-neighborhood NYC pricing: $4,500-$8,500 for 80-120 posters with overnight install and photo documentation. LES + Williamsburg is the most-booked two-neighborhood configuration — one crew night covers both sides of the river on combined pricing.",
+        a: "LES campaigns fall under our single-neighborhood NYC pricing: $4,500-$8,500 for 80-120 posters, depending on poster size, with overnight install and photo documentation. LES + Williamsburg is the most-booked two-neighborhood configuration — one crew night covers both sides of the river on combined pricing.",
       },
       {
         q: "How long do wheat paste posters last on the LES?",

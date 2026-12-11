@@ -109,7 +109,7 @@ const data: CityPageData = {
   queryAnswers: {
     blocks: [
       {
-        heading: "wild posting advertising lower east side",
+        heading: "Wild Posting Advertising Lower East Side",
         paragraphs: [
           <>
             Wild posting advertising on the Lower East Side is wheat-paste poster
@@ -122,7 +122,7 @@ const data: CityPageData = {
         ],
       },
       {
-        heading: "lower east side wild posting advertising",
+        heading: "Lower East Side Wild Posting Advertising",
         level: "h3",
         paragraphs: [
           <>

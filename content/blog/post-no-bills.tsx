@@ -26,7 +26,7 @@ export default function Post() {
       </p>
 
       <h2 id="what-does-post-no-bill-mean" style={{ textTransform: "none" }}>
-        what does post no bill mean
+        What Does Post No Bill Mean
       </h2>
       <p>
         <strong>Post no bill means the owner of that wall, fence, or barricade is prohibiting bills — posters and flyers — on that property.</strong>{" "}
@@ -39,13 +39,13 @@ export default function Post() {
         of the install.
       </Callout>
 
-      <h3 style={{ textTransform: "none" }}>what is the meaning of post no bill</h3>
+      <h3 style={{ textTransform: "none" }}>What Is the Meaning of Post No Bill</h3>
       <p>
         The meaning of post no bill is that posters and flyers are not allowed on that property.
         &quot;Bill&quot; is the older word for a poster, handbill, or playbill, and the singular &quot;post no bill&quot; on older stencils means the same thing as &quot;post no bills.&quot;
       </p>
 
-      <h3 style={{ textTransform: "none" }}>what does post no bills mean in nyc</h3>
+      <h3 style={{ textTransform: "none" }}>What Does Post No Bills Mean in NYC</h3>
       <p>
         In New York, post no bills means the owner of that barricade or wall is prohibiting posters and flyers on that property.
         Enforcement is a city matter and it varies — a stencil in SoHo and a stencil in an outer borough are the same notice, not a guarantee of the same outcome.
@@ -57,7 +57,7 @@ export default function Post() {
         <BlogLink slug="is-wheat-pasting-legal">legality guide</BlogLink>.
       </p>
 
-      <h3 style={{ textTransform: "none" }}>post no bill meaning in law</h3>
+      <h3 style={{ textTransform: "none" }}>Post No Bill Meaning in Law</h3>
       <p>
         The legal meaning of a post no bill notice, stated generally, is that the property owner prohibits posting bills and flyers on that property.
         It is not one national statute with a single penalty; cities set their own posting rules, and enforcement varies, New York included.
@@ -68,7 +68,7 @@ export default function Post() {
         counsel, not to a paste crew.
       </p>
 
-      <h3 style={{ textTransform: "none" }}>what does stick no bills mean</h3>
+      <h3 style={{ textTransform: "none" }}>What Does Stick No Bills Mean</h3>
       <p>
         Stick no bills means do not attach bills — posters or flyers — to that surface.
         &quot;Stick&quot; and &quot;post&quot; name the same act, so the notice prohibits the same thing as post no bills: no paper on that property.

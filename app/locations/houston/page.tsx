@@ -56,7 +56,7 @@ const data: CityPageData = {
   queryAnswers: {
     blocks: [
       {
-        heading: "wild posting advertising ea do east downtown",
+        heading: "Wild Posting Advertising Ea Do East Downtown",
         paragraphs: [
           <>
             Wild posting advertising in EaDo (East Downtown) is wheat-paste poster

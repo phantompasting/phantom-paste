@@ -25,7 +25,7 @@ export default function Post() {
       </p>
 
       <h2 id="wild-posting-advertising-lower-east-side" style={{ textTransform: "none" }}>
-        wild posting advertising lower east side
+        Wild Posting Advertising Lower East Side
       </h2>
       <p>
         Wild posting advertising on the Lower East Side is wheat-paste poster
@@ -36,7 +36,7 @@ export default function Post() {
       </p>
 
       <h3 id="lower-east-side-wild-posting-advertising" style={{ textTransform: "none" }}>
-        lower east side wild posting advertising
+        Lower East Side Wild Posting Advertising
       </h3>
       <p>
         Lower East Side wild posting advertising is that same wheat-paste run,
@@ -51,7 +51,7 @@ export default function Post() {
         <a href="/locations/new-york">New York wheat pasting page</a> if the
         campaign is bigger than these ten blocks. Single-neighborhood runs here
         sit in the same band as the rest of Manhattan: $4,500–$8,500 for 80–120
-        posters.
+        posters, depending on poster size.
       </p>
       <Callout variant="accent" label="Planning a campaign?" href="/contact" cta="Get a quote →">
         Tell us the poster count and the week you need the Lower East Side up.
