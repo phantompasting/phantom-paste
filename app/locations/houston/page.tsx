@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import CityPageTemplate, { type CityPageData } from "@/components/CityPageTemplate";
 import { KW_CITY_BASE, cityBuyerIntent } from "@/lib/keywordSets";
 
@@ -51,7 +52,32 @@ const data: CityPageData = {
   ],
   heroImage1: { src: "/gallery/wheat-paste-wall-location-los-angeles-wide.webp", alt: "Wheat paste wall location wide shot" },
   heroImage2: { src: "/gallery/fashionpass-wheat-paste-campaign-poster-wall.webp", alt: "FashionPass wheat paste campaign poster wall" },
-  lastUpdated: "2026-04-25",
+  lastUpdated: "2026-12-11",
+  queryAnswers: {
+    blocks: [
+      {
+        heading: "wild posting advertising ea do east downtown",
+        paragraphs: [
+          <>
+            Wild posting advertising in EaDo (East Downtown) is wheat-paste poster
+            advertising on the warehouse and loft blocks around Walker Street and
+            Polk Street. Buyers write wild posting on the plan; the crew calls the
+            same job wheat pasting, and EaDo (East Downtown) is where Houston&apos;s
+            newer arts corridor has walls people actually walk past.
+          </>,
+          <>
+            EaDo (East Downtown) sits with Montrose and the Heights on the walkable
+            triangle we install — arts-corridor foot traffic, and a mix of permitted
+            and non-permitted sites. Lead time is 10–14 business days from final art,
+            and the photo report lands within 7 business days of the install. The{" "}
+            <Link href="/locations/texas">Texas page</Link> covers Houston alongside
+            Dallas and Austin when the brief is bigger than one neighborhood.
+          </>,
+        ],
+      },
+    ],
+    links: [{ label: "Get a Houston Quote", href: "/contact" }],
+  },
   spotlight: {
     eyebrow: "Largest TX Metro",
     title: "MONTROSE + HEIGHTS + EADO ARE THE TRIANGLE",

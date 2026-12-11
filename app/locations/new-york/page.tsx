@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import CityPageTemplate, { type CityPageData } from "@/components/CityPageTemplate";
 import { KW_CITY_BASE, cityBuyerIntent, KW_CITY_PARENT_OVERLAY } from "@/lib/keywordSets";
 
@@ -104,7 +105,40 @@ const data: CityPageData = {
   ],
   heroImage1: { src: "/gallery/abff-pop-up-wheat-paste-poster-wall-pedestrians-upper-west-side-nyc.webp", alt: "Pedestrians walking past a wheat paste poster wall on the Upper West Side", position: "right bottom" },
   heroImage2: { src: "/gallery/abff-pop-up-calvin-priice-wheat-paste-poster-grid-upper-west-side-nyc.webp", alt: "Wheat paste poster grid on the Upper West Side, Manhattan", position: "right bottom" },
-  lastUpdated: "2026-09-24",
+  lastUpdated: "2026-12-11",
+  queryAnswers: {
+    blocks: [
+      {
+        heading: "wild posting advertising lower east side",
+        paragraphs: [
+          <>
+            Wild posting advertising on the Lower East Side is wheat-paste poster
+            advertising along Ludlow, Orchard, Stanton, Rivington, and the Bowery.
+            It is the same New York wheat pasting we run in the rest of the city —
+            agencies say wild posting, the install is wheat paste — and the{" "}
+            <Link href="/blog/wheat-pasting-lower-east-side">Lower East Side guide</Link>{" "}
+            walks those walls block by block.
+          </>,
+        ],
+      },
+      {
+        heading: "lower east side wild posting advertising",
+        level: "h3",
+        paragraphs: [
+          <>
+            Lower East Side wild posting advertising is that neighborhood booked on
+            its own, inside a New York wheat-paste campaign. Same posters and the
+            same crew; the phrase is the media-plan name for wheat pasting on those
+            blocks, which is why Manhattan quotes usually start there.
+          </>,
+        ],
+      },
+    ],
+    links: [
+      { label: "Read the Lower East Side Guide", href: "/blog/wheat-pasting-lower-east-side" },
+      { label: "Get an LES Quote", href: "/contact" },
+    ],
+  },
   neighborhoodGuides: {
     title: "NYC NEIGHBORHOOD GUIDES",
     posts: [

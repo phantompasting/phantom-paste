@@ -2,6 +2,7 @@
  * Shared city landing page template — used by all /locations/ pages.
  * Server component — no "use client" needed.
  */
+import type { ReactNode } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import SiteNav from "@/components/SiteNav";
@@ -129,6 +130,18 @@ export interface CityPageData {
     title: string;
     body: string;
     images: ReadonlyArray<{ src: string; alt: string; caption: string; width: number; height: number }>;
+  };
+  /**
+   * Verbatim search-query blocks. Headings render as written — no uppercase
+   * transform — so the query text stays intact. One H1 still lives in the hero.
+   */
+  queryAnswers?: {
+    blocks: ReadonlyArray<{
+      heading: string;
+      level?: "h2" | "h3";
+      paragraphs: ReadonlyArray<ReactNode>;
+    }>;
+    links?: ReadonlyArray<{ label: string; href: string }>;
   };
 }
 
@@ -596,6 +609,84 @@ export default function CityPageTemplate({ data }: { data: CityPageData }) {
                     <span aria-hidden style={{ color: ACCENT, fontSize: "20px" }}>→</span>
                   </Link>
                 ))}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {/* ── Verbatim query answers (optional) ───────────────
+            Headings are the search query as written. text-transform stays
+            off so a lowercase query is not restyled into a display headline. */}
+        {data.queryAnswers && data.queryAnswers.blocks.length > 0 && (
+          <section id="query-answers" className="px-5 sm:px-8 md:px-12 lg:px-16 pb-24 md:pb-32">
+            <div className="max-w-[820px] mx-auto">
+              <div
+                className="query-answers rounded-3xl p-8 md:p-12"
+                style={{
+                  background: "rgba(255,255,255,0.46)",
+                  backdropFilter: "blur(8px)",
+                  WebkitBackdropFilter: "blur(8px)",
+                  border: "1px solid rgba(255,255,255,0.7)",
+                  boxShadow: "0 18px 48px rgba(0,0,0,0.10)",
+                }}
+              >
+                {data.queryAnswers.blocks.map((block) => {
+                  const Heading = block.level === "h3" ? "h3" : "h2";
+                  return (
+                    <div key={block.heading} className="mb-8 last:mb-0">
+                      <Heading
+                        className="font-black m-0 mb-4 leading-[1.2]"
+                        style={{
+                          fontSize: block.level === "h3"
+                            ? "clamp(20px, 2.2vw, 26px)"
+                            : "clamp(26px, 3vw, 36px)",
+                          letterSpacing: "-0.03em",
+                          textTransform: "none",
+                          color: "#1A1A1A",
+                        }}
+                      >
+                        {block.heading}
+                      </Heading>
+                      {block.paragraphs.map((paragraph, i) => (
+                        <p
+                          key={i}
+                          className="font-light leading-relaxed m-0 mb-4 last:mb-0"
+                          style={{ color: "rgba(0,0,0,0.72)", fontSize: "16px" }}
+                        >
+                          {paragraph}
+                        </p>
+                      ))}
+                    </div>
+                  );
+                })}
+                <style>{`
+                  .query-answers p a {
+                    color: #1A1A1A;
+                    text-decoration: none;
+                    border-bottom: 1.5px solid ${ACCENT};
+                    padding-bottom: 1px;
+                  }
+                `}</style>
+                {data.queryAnswers.links && data.queryAnswers.links.length > 0 && (
+                  <div className="flex flex-wrap gap-x-6 gap-y-3 mt-2">
+                    {data.queryAnswers.links.map((lnk) => (
+                      <Link
+                        key={lnk.href + lnk.label}
+                        href={lnk.href}
+                        className="inline-flex items-center gap-2 font-bold uppercase no-underline"
+                        style={{
+                          fontSize: "11px",
+                          letterSpacing: "0.22em",
+                          color: ACCENT,
+                          borderBottom: `1.5px solid ${ACCENT}`,
+                          paddingBottom: 3,
+                        }}
+                      >
+                        {lnk.label} <span aria-hidden>→</span>
+                      </Link>
+                    ))}
+                  </div>
+                )}
               </div>
             </div>
           </section>
