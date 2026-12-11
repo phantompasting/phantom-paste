@@ -9,6 +9,15 @@
  * /locations/los-angeles on the "wheat pasting los angeles" service query.
  */
 export const GALLERY_IMGS = [
+  // ── Turtle Beach Miami Install Pt. 2 — Wynwood + Downtown Miami (latest job) ──
+  // Second poster design ("Join the Hunt. Win 25K IRL.") from the Dec 8
+  // refresh: fence and skyline walls plus pole placements. Logo watermark
+  // on all four.
+  { src: "/gallery/turtle-beach-join-the-hunt-wheat-paste-poster-wall-construction-fence-nw-28th-st-wynwood-miami.webp", label: "Turtle Beach Pt. 2 — NW 28th St Fence", alt: "Eight Turtle Beach Join the Hunt wheat paste posters in a two-row grid on a construction fence on NW 28th Street in Wynwood, Miami", tag: "Wheat Paste", campaign: "turtle-beach-miami-pt-2" },
+  { src: "/gallery/turtle-beach-join-the-hunt-wheat-paste-poster-wall-skyline-ne-1st-ave-downtown-miami.webp", label: "Turtle Beach Pt. 2 — Downtown Wall", alt: "Ten Turtle Beach Join the Hunt wheat paste posters in a two-row grid on a dark wall below high-rise towers on NE 1st Avenue in Downtown Miami", tag: "Wheat Paste", campaign: "turtle-beach-miami-pt-2" },
+  { src: "/gallery/turtle-beach-join-the-hunt-wheat-paste-posters-pole-wrap-mural-n-miami-ave-wynwood-miami.webp", label: "Turtle Beach Pt. 2 — N Miami Ave Pole Wrap", alt: "Four Turtle Beach Join the Hunt wheat paste posters wrapped around a pole beside a cartoon mural on North Miami Avenue in Wynwood, Miami", tag: "Wheat Paste", campaign: "turtle-beach-miami-pt-2" },
+  { src: "/gallery/turtle-beach-join-the-hunt-wheat-paste-poster-light-pole-nw-24th-st-wynwood-miami.webp", label: "Turtle Beach Pt. 2 — NW 24th St Pole", alt: "Single Turtle Beach Join the Hunt wheat paste poster on a gray light pole on NW 24th Street in Wynwood, Miami", tag: "Wheat Paste", campaign: "turtle-beach-miami-pt-2" },
+
   // ── Denver, CO — Denver Summit FC welcome for Sarah Gorden ──
   // "Welcome to Denver" wheat paste grids: her portrait alternating with
   // the welcome line. Logo watermark on all four. No street names.
@@ -25,7 +34,7 @@ export const GALLERY_IMGS = [
   { src: "/gallery/cleveland-odeon-wheat-pasting-3.webp", label: "Cleveland — Window Grid", alt: "The Odeon 2027 lineup wheat paste posters in a color grid on a Cleveland storefront window", tag: "Wheat Paste", campaign: "cleveland-oh" },
   { src: "/gallery/cleveland-odeon-wheat-pasting-4.webp", label: "Cleveland — Plywood Boards", alt: "The Odeon concert lineup wheat paste posters on plywood boards beside a Cleveland storefront", tag: "Wheat Paste", campaign: "cleveland-oh" },
 
-  // ── Turtle Beach — Wynwood, Miami, FL (latest job) ──
+  // ── Turtle Beach — Wynwood, Miami, FL ──
   // Three-design 24"x36" teaser series ("Look familiar?" / "12 1 26") in
   // two-row grids along NW 28th St and N Miami Ave in Wynwood. Wave 1
   // installed Nov 19. Logo watermark on all four, one photo per wall.
@@ -242,6 +251,7 @@ export type GalleryCampaignMeta = {
 };
 
 export const GALLERY_CAMPAIGNS: Record<string, GalleryCampaignMeta> = {
+  "turtle-beach-miami-pt-2": { name: "Turtle Beach Miami Install Pt. 2", place: "Wynwood + Downtown Miami, FL", when: "Dec 2026" },
   "denver-co": {
     name: "Denver, CO",
     place: "Denver Summit FC",

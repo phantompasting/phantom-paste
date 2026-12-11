@@ -28,6 +28,23 @@ const BASE = "https://www.phantompasting.com";
 // title: short descriptive label (shown in Google Images search results)
 // caption: longer alt-style text for image context
 const IMAGE_META: Record<string, { title: string; caption: string }> = {
+  // ── Turtle Beach Miami Install Pt. 2 — Wynwood + Downtown Miami, FL ──
+  "turtle-beach-join-the-hunt-wheat-paste-poster-wall-construction-fence-nw-28th-st-wynwood-miami.webp": {
+    title: "Turtle Beach Join the Hunt Poster Wall — Wynwood, Miami",
+    caption: "Eight Turtle Beach Join the Hunt wheat paste posters in a two-row grid on a construction fence on NW 28th Street in Wynwood, Miami — by Phantom Pasting",
+  },
+  "turtle-beach-join-the-hunt-wheat-paste-poster-wall-skyline-ne-1st-ave-downtown-miami.webp": {
+    title: "Turtle Beach Join the Hunt Poster Wall — Downtown Miami",
+    caption: "Ten Turtle Beach Join the Hunt wheat paste posters in a two-row grid on a dark wall below high-rise towers on NE 1st Avenue in Downtown Miami — by Phantom Pasting",
+  },
+  "turtle-beach-join-the-hunt-wheat-paste-posters-pole-wrap-mural-n-miami-ave-wynwood-miami.webp": {
+    title: "Turtle Beach Join the Hunt Pole Wrap — Wynwood, Miami",
+    caption: "Four Turtle Beach Join the Hunt wheat paste posters wrapped around a pole beside a cartoon mural on North Miami Avenue in Wynwood, Miami — by Phantom Pasting",
+  },
+  "turtle-beach-join-the-hunt-wheat-paste-poster-light-pole-nw-24th-st-wynwood-miami.webp": {
+    title: "Turtle Beach Join the Hunt Pole Poster — Wynwood, Miami",
+    caption: "Single Turtle Beach Join the Hunt wheat paste poster on a gray light pole on NW 24th Street in Wynwood, Miami — by Phantom Pasting",
+  },
   // ── Denver, CO — Denver Summit FC welcome for Sarah Gorden ──
   "denver-sarah-gorden-wheat-pasting-1.webp": {
     title: "Sarah Gorden Wheat Paste Wall — Denver",
